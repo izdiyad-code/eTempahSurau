@@ -9,6 +9,7 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LanguageController;
 use App\Http\Controllers\PicController;
+use App\Http\Controllers\PrayerTimeController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +22,8 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/lang/{locale}', [LanguageController::class, 'switch'])->name('lang.switch');
 Route::get('/announcements', [AnnouncementController::class, 'index'])->name('announcements.index');
 Route::get('/calendar/events', [HomeController::class, 'calendarEvents'])->name('calendar.events');
+Route::get('/prayer-times', [PrayerTimeController::class, 'index'])->name('prayer-times');
+Route::get('/prayer-times/timings', [PrayerTimeController::class, 'timings'])->name('prayer-times.timings');
 
 /*
 |--------------------------------------------------------------------------

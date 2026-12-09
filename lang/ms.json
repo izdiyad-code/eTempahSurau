@@ -443,5 +443,19 @@
  "Total bookings": "Jumlah tempahan",
  "Upcoming approved": "Tempahan diluluskan akan datang",
  "Verified / settled deposit": "Deposit disahkan / diselesaikan",
- "Forfeited deposit": "Deposit dilucutkan"
+ "Forfeited deposit": "Deposit dilucutkan",
+ "Prayer Times": "Waktu Solat",
+ "Check today's prayer schedule for your city.": "Semak jadual waktu solat hari ini untuk bandar anda.",
+ "City and country": "Bandar dan negara",
+ "Local time": "Waktu tempatan",
+ "Next prayer": "Solat seterusnya",
+ "Today's prayer schedule": "Jadual waktu solat hari ini",
+ "Times are provided by AlAdhan and may differ from your local mosque or official authority.": "Waktu disediakan oleh AlAdhan dan mungkin berbeza daripada surau atau pihak berkuasa rasmi tempatan anda.",
+ "Prayer times are temporarily unavailable. Please try again.": "Waktu solat tidak tersedia buat sementara waktu. Sila cuba lagi.",
+ "Fajr": "Subuh",
+ "Sunrise": "Syuruk",
+ "Dhuhr": "Zohor",
+ "Asr": "Asar",
+ "Maghrib": "Maghrib",
+ "Isha": "Isyak"
 }
